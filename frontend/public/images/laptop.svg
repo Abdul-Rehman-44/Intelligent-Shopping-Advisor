@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0b1220"/>
+  <rect x="170" y="90" width="460" height="260" rx="18" fill="#111827" stroke="#60a5fa" stroke-width="8"/>
+  <rect x="200" y="120" width="400" height="200" rx="8" fill="#1e293b"/>
+  <rect x="130" y="360" width="540" height="26" rx="10" fill="#334155"/>
+  <text x="400" y="450" text-anchor="middle" fill="#dbeafe" font-size="38" font-family="Segoe UI, Arial">Laptop</text>
+</svg>

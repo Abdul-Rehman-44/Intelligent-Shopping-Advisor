@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="40" fill="#f68b1f" />
+  <g transform="translate(24, 48)">
+    <path d="M10 80 L24 80 L32 53 L122 53 L134 80 L150 80 L140 43 H36 Z" fill="#000" />
+    <path d="M34 87 L42 109 L126 109 L132 87 Z" fill="#000" />
+    <path d="M56 58 L70 58 L74 78 L58 78 Z" fill="#fff" />
+    <path d="M86 58 L100 58 L104 78 L88 78 Z" fill="#fff" />
+    <path d="M110 44 H126 V59 H110 Z" fill="#fff" />
+    <path d="M46 24 H116 V34 H46 Z" fill="#000" />
+    <path d="M0 78 H160 V98 H0 Z" fill="#000" opacity="0.12" />
+    <circle cx="145" cy="36" r="16" fill="#fff" />
+    <path d="M142 32 L146 46 L154 46 L148 52 L150 64 L142 56 L134 64 L136 52 L130 46 L138 46 Z" fill="#f68b1f" />
+  </g>
+</svg>

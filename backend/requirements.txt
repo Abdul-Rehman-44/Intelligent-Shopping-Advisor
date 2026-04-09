@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+pydantic
+python-dotenv
+beautifulsoup4
+requests
+httpx
+pytest
+playwright
+groq
+sqlalchemy
+psycopg2-binary

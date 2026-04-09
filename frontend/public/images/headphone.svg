@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0b1220"/>
+  <path d="M240 270a160 160 0 1 1 320 0" fill="none" stroke="#f59e0b" stroke-width="22"/>
+  <rect x="220" y="250" width="70" height="140" rx="20" fill="#1f2937" stroke="#f59e0b" stroke-width="6"/>
+  <rect x="510" y="250" width="70" height="140" rx="20" fill="#1f2937" stroke="#f59e0b" stroke-width="6"/>
+  <text x="400" y="470" text-anchor="middle" fill="#fde68a" font-size="38" font-family="Segoe UI, Arial">Headphone</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0b1220"/>
+  <rect x="140" y="90" width="520" height="280" rx="18" fill="#111827" stroke="#a78bfa" stroke-width="8"/>
+  <rect x="170" y="120" width="460" height="220" rx="8" fill="#1e293b"/>
+  <rect x="360" y="370" width="80" height="40" rx="8" fill="#475569"/>
+  <rect x="300" y="408" width="200" height="18" rx="8" fill="#334155"/>
+  <text x="400" y="470" text-anchor="middle" fill="#ddd6fe" font-size="38" font-family="Segoe UI, Arial">Monitor</text>
+</svg>
