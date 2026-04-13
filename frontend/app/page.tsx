@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent, type KeyboardEvent } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, Bolt, Cloud, Globe2, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Bolt, Clock3, Cloud, Globe2, ShieldCheck, Sparkles } from "lucide-react";
 import type { ApiResponse, MetricsResponse } from "../lib/types";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8001";
